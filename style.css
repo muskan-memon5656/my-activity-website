@@ -1,0 +1,165 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Har Page Ka Alag Background Color */
+.page-home { background-color: lightpink; }
+.page-makeup { background-color: lavender; }
+.page-skincare { background-color: lightblue; }
+.page-contact { background-color: lightgreen; }
+
+/* Navbar */
+.navbar {
+  background-color: deeppink;
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.page-makeup .navbar { background-color: purple; }
+.page-skincare .navbar { background-color: blue; }
+.page-contact .navbar { background-color: green; }
+
+.logo {
+  font-size: 22px;
+  margin: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Hero Section - Home Page */
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+  color: black;
+}
+
+.hero h2 {
+  font-size: 30px;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  padding: 20px 0;
+}
+
+h2 {
+  text-align: center;
+  color: black;
+}
+
+.center { text-align: center; }
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.product {
+  background-color: white;
+  width: 220px;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid pink;
+}
+
+.product img {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+}
+
+.emoji-box {
+  font-size: 18px;
+  background-color: lavenderblush;
+  padding: 8px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.product h3 {
+  margin: 10px 0 5px 0;
+  color: black;
+}
+
+.product p {
+  color: grey;
+  font-size: 14px;
+}
+
+.price {
+  color: mediumvioletred;
+  font-weight: bold;
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+button {
+  background-color: deeppink;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.page-makeup button { background-color: purple; }
+.page-skincare button { background-color: blue; }
+.page-contact button { background-color: green; }
+
+.big-btn {
+  width: 200px;
+  margin: 5px;
+}
+
+.white-btn {
+  background-color: white;
+  color: deeppink;
+}
+
+.about-box {
+  background-color: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.about-box p {
+  margin: 8px 0;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid grey;
+  border-radius: 8px;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
